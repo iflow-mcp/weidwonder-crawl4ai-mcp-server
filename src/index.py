@@ -155,8 +155,11 @@ async def search(query: str, num_results: int = 10, engine: str = "duckduckgo") 
 async def cleanup():
     await close_crawler()
 
-if __name__ == "__main__":
+def main():
     try:
         mcp.run()
     finally:
         asyncio.run(cleanup())
+
+if __name__ == "__main__":
+    main()
